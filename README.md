@@ -13,6 +13,7 @@ Each stack already has its own excellent, focused awesome-list (linked below, in
 - [Capacitor](#capacitor)
 - [React Native](#react-native)
 - [Flutter](#flutter)
+- [Testing](#testing)
 - [On-Device & Mobile AI](#on-device--mobile-ai)
 - [Real-World Case Studies](#real-world-case-studies)
 - [Learning Resources](#learning-resources)
@@ -90,6 +91,10 @@ Tools:
 
 - [pub.dev](https://pub.dev/) - Official package repository for Dart and Flutter.
 - [DevTools](https://docs.flutter.dev/tools/devtools) - Official suite of performance and debugging tools for Flutter and Dart apps.
+
+## Testing
+
+- [Agent QA](https://github.com/vostride/agent-qa) - Runs natural-language Android and iOS application tests with execution memory, UI recovery, and CLI/MCP access, under the source-available FSL-1.1-ALv2 license.
 
 ## On-Device & Mobile AI
 
